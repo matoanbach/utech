@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "rhythm-surface",
+  "slug": "rhythm-surface",
+  "name": "Rhythm Surface",
+  "series": "Rhythm",
+  "category": "cylinders",
+  "sourcePage": "https://www.utechnology.ca/rhythm-surface",
+  "description": "LED cylinder fixture engineered for consistent architectural lighting across the Rhythm family, with selectable power, CCT, beam angle, and finish options.",
+  "heroImage": "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/b82798f4-7c35-4668-b975-ca1cc19f9978/UT-RCS-WH-BK-OFF.png?content-type=image%2Fpng",
+  "galleryImages": [
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/8eaf851d-664f-4c43-9da3-6b27e0427bca/UT-ICONBANNER_Rhythm%2BCylinders-%2BTall.jpg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1664492888783-DDAA8HB8B8GUFI7OJLH3/RHYTHM2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1661195371655-RIUJLBJ0IAXQMTQ5Q08S/RHYTHM7.jpg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1659549061365-KW99GUBEXD0632THU3T2/RHYTHM1.jpg"
+  ],
+  "documents": {
+    "specSheet": "https://www.utechnology.ca/s/UT_Rhythm-Cylinders-Surface-R06.pdf",
+    "installationGuide": "https://www.utechnology.ca/s/UT_Rhythm-Cylinders-Advanced-InstallSheet_BookType.pdf",
+    "iesFiles": "https://www.utechnology.ca/s/UT-RC-IES-Files.zip"
+  },
+  "specContent": {
+    "dimensionsSummary": [
+      "Body: D1 4-3/8 in x H 6-11/16 in",
+      "Aperture: D2 2-1/2 in",
+      "All dimensions are approximate; verify with a physical sample for final coordination."
+    ],
+    "productDrawings": [
+      {
+        "label": "Surface cylinder dimensional drawing",
+        "url": "https://www.utechnology.ca/s/UT_Rhythm-Cylinders-Surface-R06.pdf",
+        "note": "See the specification sheet for the dimensional drawing and aperture callout."
+      }
+    ],
+    "photometricResources": [
+      {
+        "label": "IES bundle",
+        "url": "https://www.utechnology.ca/s/UT-RC-IES-Files.zip",
+        "note": "Beam distributions are available for 25D, 40D, and 60D optics."
+      }
+    ],
+    "orderingGuide": {
+      "summary": "Specify the Rhythm Surface fixture by selecting power, beam angle, CCT, and finish color.",
+      "steps": [
+        "Choose power: 15W, 20W, or 25W.",
+        "Choose beam angle: 25 deg, 40 deg, or 60 deg.",
+        "Choose CCT: 2700K, 3000K, or 3500K.",
+        "Choose finish color: Black or White.",
+        "Add any extra interchangeable TIR optics if required."
+      ],
+      "resources": [
+        {
+          "label": "Specification sheet",
+          "url": "https://www.utechnology.ca/s/UT_Rhythm-Cylinders-Surface-R06.pdf"
+        },
+        {
+          "label": "Installation guide",
+          "url": "https://www.utechnology.ca/s/UT_Rhythm-Cylinders-Advanced-InstallSheet_BookType.pdf"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "wattageOptions": [
+      "15W",
+      "20W",
+      "25W"
+    ],
+    "lumenOptions": [
+      "1500 Lm +/- 10%",
+      "1800 Lm +/- 10%",
+      "2400 Lm +/- 10%"
+    ],
+    "cctOptions": [
+      "2700K",
+      "3000K",
+      "3500K"
+    ],
+    "beamAngleOptions": [
+      "25 deg",
+      "40 deg",
+      "60 deg"
+    ],
+    "finishOptions": [
+      "Black",
+      "White"
+    ],
+    "dimmingOptions": [
+      "TRIAC",
+      "0-10V"
+    ],
+    "cri": "90+",
+    "temperatureRating": "-30C to +40C",
+    "rating": "IP20",
+    "construction": "Aluminum body, acrylic lens",
+    "mounting": "Standard 4 in octagonal junction box",
+    "certifications": [
+      "cETL Listed to CSA Standards",
+      "ETL",
+      "CE",
+      "FCC",
+      "RoHS"
+    ],
+    "warranty": "5 years",
+    "expectedLife": "100000 hours",
+    "dimensions": "Body: D1 4-3/8 in x H 6-11/16 in; Aperture: D2 2-1/2 in",
+    "dimensionsNote": "All dimensions are approximate; see source spec sheet for exact sizing.",
+    "configurationCount": 2160
+  },
+  "prototypeDefaults": {
+    "quantity": 12,
+    "wattage": "20W",
+    "cct": "3000K",
+    "beamAngle": "40 deg",
+    "finish": "White"
+  },
+  "sampling": {
+    "status": "ready",
+    "requiredSelections": [
+      "quantity",
+      "wattage",
+      "cct",
+      "beamAngle",
+      "finish"
+    ],
+    "optionalSelections": [],
+    "autoSelectedSelections": [],
+    "hiddenSelections": []
+  }
+}

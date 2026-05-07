@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ufh",
+  "slug": "ufh",
+  "name": "UltraFlex Horizontal",
+  "series": "UltraFlex",
+  "category": "linear",
+  "sourcePage": "https://www.utechnology.ca/ufh",
+  "description": "Bendable and hermetically sealed horizontal linear LED system for indoor and outdoor use, with mono-color and RGBW options and multiple installation methods.",
+  "heroImage": "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/30b72dd5-3413-4cda-8ac2-960337087920/UFH-main-off.png?content-type=image%2Fpng",
+  "galleryImages": [
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/d138ef35-0b68-40ae-91c7-f9742c7fddca/Ultra-Flex-Series-Bendable-Architectural-23.jpg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1717090265606-WMOS2HG58454P64Y1K6P/Ultra_Flex-3.png",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1717089587371-GY5MWDC79BC498AUIGW3/Ultraflex-2.png"
+  ],
+  "documents": {
+    "specSheetFlat": "https://www.utechnology.ca/s/UT_Ultra-Flex-Series_UFH-F-R26-01.pdf",
+    "specSheetDome": "https://www.utechnology.ca/s/UT_SpecSheet_UltraFlex-Series_UFH-DOME.pdf",
+    "specSheetMini": "https://www.utechnology.ca/s/UT_SpecSheet_Ultra-Flex-Series_UFMH-R01.pdf"
+  },
+  "specContent": {
+    "dimensionsSummary": [
+      "Fixture cross-section: H 11/16 in x W 5/8 in",
+      "Cut distance: Mono 2-7/16 in, RGBW 2-13/16 in",
+      "Maximum run length in sampled flat spec: ~25 ft single injection",
+      "Maximum bend diameter: 2-1/2 in"
+    ],
+    "productDrawings": [
+      {
+        "label": "UltraFlex Horizontal flat spec drawing",
+        "url": "https://www.utechnology.ca/s/UT_Ultra-Flex-Series_UFH-F-R26-01.pdf",
+        "note": "Includes flat horizontal product geometry, connector layouts, and mounting references."
+      },
+      {
+        "label": "Mounting channel and clip references",
+        "url": "https://www.utechnology.ca/s/UT_Ultra-Flex-Series_UFH-F-R26-01.pdf",
+        "note": "See installation method pages for clip and channel dimensions."
+      }
+    ],
+    "photometricResources": [
+      {
+        "label": "Flat spec performance reference",
+        "url": "https://www.utechnology.ca/s/UT_Ultra-Flex-Series_UFH-F-R26-01.pdf",
+        "note": "Includes delivered lumens per foot, beam angle, CRI, and RGBW/mono performance references."
+      }
+    ],
+    "orderingGuide": {
+      "summary": "Specify UltraFlex Horizontal by selecting the part family, CCT, IP rating, installation method, and wire-connection approach.",
+      "steps": [
+        "Select part family: Flat, Dome, or Mini.",
+        "Select CCT: 2700K, 3000K, 3500K, 4000K, or RGBW.",
+        "Select IP rating based on project condition.",
+        "Select installation method: mounting clips or mounting channel.",
+        "Select wire connection orientation and any custom wire lead length."
+      ],
+      "resources": [
+        {
+          "label": "Flat specification sheet",
+          "url": "https://www.utechnology.ca/s/UT_Ultra-Flex-Series_UFH-F-R26-01.pdf"
+        },
+        {
+          "label": "Dome specification sheet",
+          "url": "https://www.utechnology.ca/s/UT_SpecSheet_UltraFlex-Series_UFH-DOME.pdf"
+        },
+        {
+          "label": "Mini specification sheet",
+          "url": "https://www.utechnology.ca/s/UT_SpecSheet_Ultra-Flex-Series_UFMH-R01.pdf"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "partNumberFamilies": [
+      "UT-UFH-F-24V",
+      "UT-UFH-DM-24V",
+      "UT-UFMH-24V"
+    ],
+    "wattageOptions": [
+      "3.0 W/ft"
+    ],
+    "lumenOptions": [
+      "Mono: 210 lm/ft",
+      "RGBW: 130 lm/ft"
+    ],
+    "cctOptions": [
+      "2700K",
+      "3000K",
+      "3500K",
+      "4000K",
+      "RGBW"
+    ],
+    "beamAngleOptions": [
+      "115 deg"
+    ],
+    "finishOptions": [],
+    "dimmingOptions": [
+      "<1% dimming range",
+      "Forward Phase",
+      "Reverse Phase",
+      "TRIAC",
+      "MLV",
+      "ELV",
+      "0-10V"
+    ],
+    "inputVoltage": "24V DC",
+    "rating": "Wet rated / IP67 options on page, IP67 and IP68 listed in ordering info",
+    "cri": "90+",
+    "expectedLife": "+50000 hours",
+    "temperatureRating": "-40C to +40C",
+    "dimensions": "H: 11/16 in x W: 5/8 in",
+    "cutDistance": {
+      "mono": "2-7/16 in",
+      "rgbw": "2-13/16 in"
+    },
+    "maxRunLength": "~25 ft single injection in flat spec",
+    "maxBendDiameter": "2-1/2 in",
+    "mountingOptions": [
+      "Aluminum mounting channel",
+      "Mounting clips",
+      "Surface mounted",
+      "Recess mounted"
+    ],
+    "installationMethodOptions": [
+      "MC: Mounting Clips",
+      "MCH: Mounting Channel",
+      "Perpendicular wire connection",
+      "In-Line wire connection"
+    ],
+    "certifications": [
+      "cUL to CSA Standards",
+      "RoHS"
+    ],
+    "warranty": "5 years",
+    "notes": [
+      "Marketing page says run lengths up to 32 ft; flat spec text lists ~25 ft single injection.",
+      "Spec text references IP67 product tolerances due to encapsulation."
+    ]
+  },
+  "prototypeDefaults": {
+    "quantity": 24,
+    "wattage": "3.0 W/ft",
+    "cct": "3000K",
+    "beamAngle": "115 deg",
+    "finish": null
+  },
+  "sampling": {
+    "status": "ready",
+    "requiredSelections": [
+      "quantity",
+      "wattage",
+      "cct"
+    ],
+    "optionalSelections": [
+      "beamAngle"
+    ],
+    "autoSelectedSelections": [
+      "wattage",
+      "beamAngle"
+    ],
+    "hiddenSelections": [
+      "finish"
+    ],
+    "notes": [
+      "Hide the finish selector because no finish options are defined for this product.",
+      "Beam angle has one option and can be preselected.",
+      "Treat this as the horizontal sample variant unless a higher-level variant selector is added later."
+    ]
+  }
+}

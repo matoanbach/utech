@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "terra-igl-7w",
+  "slug": "terra-igl-7w",
+  "name": "7W In-Ground Light",
+  "series": "TERRA",
+  "category": "outdoor",
+  "sourcePage": "https://www.utechnology.ca/terra-igl-7w",
+  "description": "Compact outdoor in-ground architectural pin light designed for landscape, concrete, driveway, and deck installations, with mono, RGBW, and custom CCT options.",
+  "heroImage": "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/aa5c09e0-ca78-45a8-b0fa-fd4815bd1c88/UT-IGL-7W-off.png?content-type=image%2Fpng",
+  "galleryImages": [
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1f72e1c3-b229-427d-839e-462bd1efc05d/terra-igl-3-7-7t+icons+TALL+wt+LG.png",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/a16697ed-3886-4f0e-b97f-e4d597ee2e18/IGL+1.jpeg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1705441805781-APENPP7O17P6YHNI273A/IMG_0246.jpeg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1713204544656-KV3BVQ3Q9P7NCLSS8IEF/IMG_1819.jpg"
+  ],
+  "documents": {
+    "specSheet": "https://www.utechnology.ca/s/IGL_7W_REV02.pdf",
+    "installationGuide": "https://www.utechnology.ca/s/IGL-7W_InstallGuide-st9j.pdf",
+    "iesFiles": "https://www.utechnology.ca/s/UT-IGL-R-7W-30K-IES.zip"
+  },
+  "specContent": {
+    "dimensionsSummary": [
+      "Fixture body: D 2.76 in x H 3.76 in",
+      "Glass pressure capacity: 3500 lbs",
+      "Suitable for in-ground and in-concrete installations."
+    ],
+    "productDrawings": [
+      {
+        "label": "7W IGL dimensional drawing",
+        "url": "https://www.utechnology.ca/s/IGL_7W_REV02.pdf",
+        "note": "Use the spec sheet drawing to coordinate the in-ground body and top plate assembly."
+      },
+      {
+        "label": "Installation guide",
+        "url": "https://www.utechnology.ca/s/IGL-7W_InstallGuide-st9j.pdf",
+        "note": "Includes installation references for concrete and landscape applications."
+      }
+    ],
+    "photometricResources": [
+      {
+        "label": "IES files",
+        "url": "https://www.utechnology.ca/s/UT-IGL-R-7W-30K-IES.zip",
+        "note": "Use for beam spread and photometric analysis of the 7W IGL output."
+      }
+    ],
+    "orderingGuide": {
+      "summary": "Specify the 7W IGL by selecting CCT, beam distribution, dimming strategy, and required site accessories.",
+      "steps": [
+        "Choose CCT: 2700K, RGBW, or Custom.",
+        "Choose beam type: Symmetrical 15 deg, Symmetrical 40 deg, or Asymmetrical 15 deg.",
+        "Confirm dimming and driver approach: DALI, TRIAC, or 0-10V with the ELE 24V driver platform.",
+        "Add mounting sleeves, waterproof connectors, and burial wire as required by the site condition."
+      ],
+      "resources": [
+        {
+          "label": "Specification sheet",
+          "url": "https://www.utechnology.ca/s/IGL_7W_REV02.pdf"
+        },
+        {
+          "label": "Installation guide",
+          "url": "https://www.utechnology.ca/s/IGL-7W_InstallGuide-st9j.pdf"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "wattageOptions": [
+      "6.3W"
+    ],
+    "lumenOptions": [
+      "500 Lm"
+    ],
+    "cctOptions": [
+      "2700K",
+      "RGBW",
+      "Custom"
+    ],
+    "beamAngleOptions": [
+      "Symmetrical 15 deg",
+      "Symmetrical 40 deg",
+      "Asymmetrical 15 deg",
+      "Custom by request"
+    ],
+    "finishOptions": [],
+    "dimmingOptions": [
+      "DALI",
+      "TRIAC",
+      "0-10V"
+    ],
+    "cri": "90+",
+    "inputVoltage": "ELE Series 24V DC remote driver",
+    "rating": "Wet location (IP67)",
+    "construction": "316 stainless steel top plate with dark grey powder coated aluminum body",
+    "mounting": "In-ground / in-concrete / other",
+    "certifications": [
+      "cETL Listed to CSA Standards",
+      "Adhesion ISO class 1",
+      "ASTM class 4B"
+    ],
+    "warranty": "3 years",
+    "expectedLife": "+50000 hours",
+    "dimensions": "D: 2.76 in x H: 3.76 in",
+    "pressureCapacity": "3500 lbs",
+    "configurationCount": 15,
+    "accessories": [
+      "Concrete mounting sleeve",
+      "Honeycomb lens",
+      "2 pin IP67 waterproof connector",
+      "5 pin IP67 waterproof connector",
+      "2 pin IP67 T-type waterproof connector",
+      "5 pin IP67 T-type waterproof connector",
+      "16 AWG burial wire"
+    ]
+  },
+  "prototypeDefaults": {
+    "quantity": 8,
+    "wattage": "6.3W",
+    "cct": "2700K",
+    "beamAngle": "Symmetrical 15 deg",
+    "finish": null
+  },
+  "sampling": {
+    "status": "ready",
+    "requiredSelections": [
+      "quantity",
+      "wattage",
+      "cct",
+      "beamAngle"
+    ],
+    "optionalSelections": [],
+    "autoSelectedSelections": [
+      "wattage"
+    ],
+    "hiddenSelections": [
+      "finish"
+    ],
+    "notes": [
+      "Hide the finish selector because no finish options are defined for this product."
+    ]
+  }
+}

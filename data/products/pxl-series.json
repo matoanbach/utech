@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "pxl-series",
+  "slug": "pxl-series",
+  "name": "Mini PXL",
+  "series": "PXL",
+  "category": "millwork",
+  "sourcePage": "https://www.utechnology.ca/pxl-series",
+  "description": "Tiny recessed architectural LED pin light for shelving, stairs, cabinetry, handrails, and accent applications, with interchangeable faceplates and RGB support.",
+  "heroImage": "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/b079e06b-7b10-497c-b30a-13079941d7af/pxl-series-lg-off%2Bwhite-n.png?content-type=image%2Fpng",
+  "galleryImages": [
+    "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/30e9e2e5-7753-4258-b632-0d8935c16a5b/pxl-series-round-on.jpg?content-type=image%2Fjpeg",
+    "https://images.squarespace-cdn.com/content/619579d8acf17e1faca72764/5be1a5f2-7b1f-4f00-9c26-ddfd84ed774d/pxl-series-square-on+white.jpg?content-type=image%2Fjpeg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1660169052481-SEM4E0YNWQS1TR8B6VXS/PXL-04.jpg",
+    "https://images.squarespace-cdn.com/content/v1/619579d8acf17e1faca72764/1660169007493-3SP7TPYUO3U1BK1O5PSD/PXL-Series-Display2.jpg"
+  ],
+  "documents": {
+    "specSheet": "https://www.utechnology.ca/s/UT_SpecSheet_PXL-Series_26-R03.pdf",
+    "installationGuide": "https://www.utechnology.ca/s/UT_InstallSheet_PXL_SERIES.pdf",
+    "iesAndRevit": "https://www.utechnology.ca/downloads-millwork"
+  },
+  "specContent": {
+    "dimensionsSummary": [
+      "Minimum required depth: 1-1/16 in",
+      "Maximum depth: 1-1/2 in",
+      "Cutout size: 9/16 in to 23/32 in"
+    ],
+    "productDrawings": [
+      {
+        "label": "Mini PXL dimensional drawing",
+        "url": "https://www.utechnology.ca/s/UT_SpecSheet_PXL-Series_26-R03.pdf",
+        "note": "Includes trim families, cutout references, and installation depth guidance."
+      },
+      {
+        "label": "Installation guide",
+        "url": "https://www.utechnology.ca/s/UT_InstallSheet_PXL_SERIES.pdf",
+        "note": "Use for recess mounting and driver coordination details."
+      }
+    ],
+    "photometricResources": [
+      {
+        "label": "IES and Revit download hub",
+        "url": "https://www.utechnology.ca/downloads-millwork",
+        "note": "Use for photometric studies and model coordination."
+      }
+    ],
+    "orderingGuide": {
+      "summary": "Specify Mini PXL by selecting CCT, shape, trim finish, and beam behavior via the faceplate family.",
+      "steps": [
+        "Choose CCT: 2700K, 3000K, 3500K, or RGB.",
+        "Choose trim shape: Round, Square, or LG Round / Wide Beam.",
+        "Choose finish: Black, White, or Stainless Steel.",
+        "Choose beam result: 30 deg, 60 deg, or 90 deg depending on the selected trim family."
+      ],
+      "resources": [
+        {
+          "label": "Specification sheet",
+          "url": "https://www.utechnology.ca/s/UT_SpecSheet_PXL-Series_26-R03.pdf"
+        },
+        {
+          "label": "Installation guide",
+          "url": "https://www.utechnology.ca/s/UT_InstallSheet_PXL_SERIES.pdf"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "wattageOptions": [
+      "0.98W"
+    ],
+    "lumenOptions": [
+      "R/S trim: 15 Lm",
+      "LG trim: 30 Lm"
+    ],
+    "cctOptions": [
+      "2700K",
+      "3000K",
+      "3500K",
+      "RGB"
+    ],
+    "beamAngleOptions": [
+      "30 deg",
+      "60 deg",
+      "90 deg"
+    ],
+    "finishOptions": [
+      "Black",
+      "White",
+      "Stainless Steel"
+    ],
+    "shapeOptions": [
+      "Round",
+      "Square",
+      "LG Round / Wide Beam"
+    ],
+    "dimmingOptions": [
+      "5% (driver/dimmer dependent)"
+    ],
+    "inputVoltage": "24V DC",
+    "cri": "90+",
+    "r9": "55+",
+    "rating": "Dry or Wet Location",
+    "construction": "316 stainless steel",
+    "mounting": "Friction fit recessed",
+    "certifications": [
+      "cSGS to CSA and cUL standards"
+    ],
+    "warranty": "5 years",
+    "expectedLife": "+80000 hours",
+    "dimensions": {
+      "minRequiredDepth": "1-1/16 in",
+      "maxDepth": "1-1/2 in",
+      "cutoutSize": "9/16 in - 23/32 in"
+    },
+    "specialFeatures": [
+      "Interchangeable face plates",
+      "Round/Square trims rotate between 30 deg and 60 deg",
+      "LG trim provides 90 deg beam"
+    ],
+    "configurationCount": 26
+  },
+  "prototypeDefaults": {
+    "quantity": 16,
+    "wattage": "0.98W",
+    "cct": "3000K",
+    "beamAngle": "60 deg",
+    "finish": "White",
+    "shape": "Round"
+  },
+  "sampling": {
+    "status": "ready",
+    "requiredSelections": [
+      "quantity",
+      "wattage",
+      "cct",
+      "beamAngle",
+      "finish",
+      "shape"
+    ],
+    "optionalSelections": [],
+    "autoSelectedSelections": [
+      "wattage"
+    ],
+    "hiddenSelections": [],
+    "notes": [
+      "Shape materially affects beam and lumen behavior, so it should remain visible in the prototype form."
+    ]
+  }
+}

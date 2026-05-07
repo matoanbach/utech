@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-05-07",
+  "summary": {
+    "productCount": 4,
+    "sampleableCount": 4,
+    "status": "pass"
+  },
+  "checks": [
+    {
+      "productId": "rhythm-surface",
+      "status": "pass",
+      "requiredSelections": [
+        "quantity",
+        "wattage",
+        "cct",
+        "beamAngle",
+        "finish"
+      ],
+      "autoSelectedSelections": [],
+      "hiddenSelections": [],
+      "notes": []
+    },
+    {
+      "productId": "terra-igl-7w",
+      "status": "pass",
+      "requiredSelections": [
+        "quantity",
+        "wattage",
+        "cct",
+        "beamAngle"
+      ],
+      "autoSelectedSelections": [
+        "wattage"
+      ],
+      "hiddenSelections": [
+        "finish"
+      ],
+      "notes": [
+        "Finish options are not defined in the source data, so the prototype should hide the finish selector for this product.",
+        "Wattage has a single option and can be preselected."
+      ]
+    },
+    {
+      "productId": "ufh",
+      "status": "pass",
+      "requiredSelections": [
+        "quantity",
+        "wattage",
+        "cct"
+      ],
+      "autoSelectedSelections": [
+        "wattage",
+        "beamAngle"
+      ],
+      "hiddenSelections": [
+        "finish"
+      ],
+      "notes": [
+        "Finish options are not defined in the source data, so the prototype should hide the finish selector for this product.",
+        "Beam angle has a single option and can be preselected.",
+        "The series contains multiple physical variants; the prototype may treat this record as the flat horizontal sample unless variant selection is added later."
+      ]
+    },
+    {
+      "productId": "pxl-series",
+      "status": "pass",
+      "requiredSelections": [
+        "quantity",
+        "wattage",
+        "cct",
+        "beamAngle",
+        "finish",
+        "shape"
+      ],
+      "autoSelectedSelections": [
+        "wattage"
+      ],
+      "hiddenSelections": [],
+      "notes": [
+        "Shape materially affects beam and lumen behavior, so the prototype should expose it as a selector."
+      ]
+    }
+  ]
+}

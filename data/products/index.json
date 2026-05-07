@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-07",
+  "licenseNotice": "Source content and asset URLs reference public U Technology pages. Assets are not copied into this repository.",
+  "samplingContract": {
+    "requiredBaseFields": [
+      "id",
+      "slug",
+      "name",
+      "category",
+      "sourcePage",
+      "description",
+      "heroImage",
+      "attributes",
+      "prototypeDefaults",
+      "sampling"
+    ],
+    "requiredSelectionKeys": [
+      "quantity",
+      "wattage",
+      "cct"
+    ],
+    "optionalSelectionKeys": [
+      "beamAngle",
+      "finish",
+      "shape"
+    ]
+  },
+  "products": [
+    {
+      "id": "rhythm-surface",
+      "slug": "rhythm-surface",
+      "name": "Rhythm Surface",
+      "category": "cylinders",
+      "file": "./rhythm-surface.json",
+      "samplingStatus": "ready"
+    },
+    {
+      "id": "terra-igl-7w",
+      "slug": "terra-igl-7w",
+      "name": "7W In-Ground Light",
+      "category": "outdoor",
+      "file": "./terra-igl-7w.json",
+      "samplingStatus": "ready"
+    },
+    {
+      "id": "ufh",
+      "slug": "ufh",
+      "name": "UltraFlex Horizontal",
+      "category": "linear",
+      "file": "./ufh.json",
+      "samplingStatus": "ready"
+    },
+    {
+      "id": "pxl-series",
+      "slug": "pxl-series",
+      "name": "Mini PXL",
+      "category": "millwork",
+      "file": "./pxl-series.json",
+      "samplingStatus": "ready"
+    }
+  ]
+}
