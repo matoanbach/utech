@@ -6,6 +6,7 @@ import Link from "next/link"
 import { useEffect, useMemo, useState } from "react"
 
 import { ApprovalDrawingDocument, SpecSheetDocument } from "@/lib/pdf-documents"
+import { ThemeToggle } from "@/components/theme-toggle"
 import { buildOasisJson, buildOasisRows } from "@/lib/oasis"
 import { buildInitialSelection, formatDocuments, getOptionsForKey, getStableSpecs, getVisibleSelectionKeys } from "@/lib/product-logic"
 import type { Product, ProductSelection, SelectionKey } from "@/lib/types"
@@ -215,15 +216,18 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
     <main className="min-h-screen px-6 py-8 md:px-10">
       <div className="mx-auto flex max-w-7xl flex-col gap-8">
         <div className="space-y-3">
-          <Link href="/" className="text-sm text-slate-300 transition hover:text-white">
-            ← Back to overview
-          </Link>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <Link href="/" className="text-sm text-muted-foreground transition hover:text-foreground">
+              ← Back to overview
+            </Link>
+            <ThemeToggle />
+          </div>
           <div className="space-y-2">
             <Badge variant="secondary" className="w-fit">
               Live Prototype Workflow
             </Badge>
-            <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">Document Automation Demo</h1>
-            <p className="max-w-3xl text-sm leading-7 text-slate-300 md:text-base">
+              <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">Document Automation Demo</h1>
+            <p className="max-w-3xl text-sm leading-7 text-muted-foreground md:text-base">
               Select a sample product, configure the customer-facing options, then preview or download a generated spec sheet or approval drawing.
             </p>
           </div>
@@ -242,14 +246,14 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                     </div>
 
                     <div className="w-full xl:max-w-[17rem]">
-                      <div className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+                      <div className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground/80">
                         Sample product
                       </div>
                       <select
                         id="product-select"
                         value={selectedSlug}
                         onChange={(event) => setSelectedSlug(event.target.value)}
-                        className="h-10 w-full rounded-xl border border-border/80 bg-slate-950/55 px-3 text-sm text-white outline-none ring-0 transition focus:border-primary"
+                        className="h-10 w-full rounded-xl border border-border/80 bg-input px-3 text-sm text-foreground outline-none ring-0 transition focus:border-primary"
                       >
                         {products.map((product) => (
                           <option key={product.id} value={product.slug}>
@@ -262,26 +266,26 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
 
                   <div className="min-w-0 space-y-3">
                     <h2 className="text-2xl font-semibold md:text-3xl">{selectedProduct.name}</h2>
-                    <p className="max-w-3xl text-sm leading-7 text-slate-300 md:text-base">{selectedProduct.description}</p>
+                    <p className="max-w-3xl text-sm leading-7 text-muted-foreground md:text-base">{selectedProduct.description}</p>
                   </div>
                 </div>
               </CardHeader>
               <CardContent className="space-y-6 pt-6 xl:flex-1">
                 <div className="grid gap-5 pt-4 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
-                  <div className="flex min-h-[22rem] items-center justify-center overflow-hidden rounded-2xl border border-border bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.08),_rgba(15,23,42,0.18)_42%,_rgba(2,6,23,0.62)_100%)] p-8">
+                  <div className="hero-stage flex min-h-[22rem] items-center justify-center overflow-hidden rounded-2xl border border-border p-8">
                     <img alt={selectedProduct.name} src={activeHeroImage} className="h-auto max-h-[24rem] w-full object-contain" />
                   </div>
 
                   <div className="space-y-4 pt-2">
-                    <div className="flex items-center gap-2 text-sm font-medium text-slate-100">
+                    <div className="flex items-center gap-2 text-sm font-medium text-foreground">
                       <SlidersHorizontal className="h-4 w-4 text-primary" />
                       Key reference specs
                     </div>
-                    <div className="overflow-hidden rounded-2xl border border-border bg-slate-950/35">
+                    <div className="overflow-hidden rounded-2xl border border-border bg-surface/70">
                       {summaryRows.map(([label, value], index) => (
                         <div key={label} className={`flex items-start justify-between gap-6 px-4 py-3 ${index !== summaryRows.length - 1 ? "border-b border-border" : ""}`}>
-                          <div className="text-sm text-slate-300">{label}</div>
-                          <div className="max-w-[12rem] text-right text-sm font-semibold text-white">{value}</div>
+                          <div className="text-sm text-muted-foreground">{label}</div>
+                          <div className="max-w-[12rem] text-right text-sm font-semibold text-foreground">{value}</div>
                         </div>
                       ))}
                     </div>
@@ -290,7 +294,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
 
                 <div className="grid gap-4 border-t border-border/70 pt-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
                   <div className="space-y-2.5">
-                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-300">
+                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground/80">
                       <Images className="h-4 w-4 text-primary" />
                       Reference gallery
                     </div>
@@ -301,7 +305,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                           type="button"
                           aria-pressed={activeHeroImage === image}
                           onClick={() => setActiveHeroImage((current) => (current === image ? selectedProduct.heroImage : image))}
-                          className={`aspect-[4/3] overflow-hidden rounded-lg border bg-slate-950/35 transition hover:border-slate-400 ${
+                          className={`aspect-[4/3] overflow-hidden rounded-lg border bg-surface/70 transition hover:border-muted-foreground/60 ${
                             activeHeroImage === image ? "border-primary shadow-[0_0_0_1px_rgba(251,176,64,0.45)]" : "border-border/80"
                           }`}
                         >
@@ -312,16 +316,16 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                   </div>
 
                   <div className="space-y-2.5">
-                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-300">
+                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground/80">
                       <ExternalLink className="h-4 w-4 text-secondary" />
                       Product references
                     </div>
-                    <div className="grid gap-2 text-sm text-slate-300 sm:grid-cols-2 lg:grid-cols-1">
-                      <a className="block rounded-lg border border-border/80 bg-slate-950/30 px-3 py-2 hover:bg-white/5" href={selectedProduct.sourcePage} target="_blank" rel="noreferrer">
+                    <div className="grid gap-2 text-sm text-muted-foreground sm:grid-cols-2 lg:grid-cols-1">
+                      <a className="block rounded-lg border border-border/80 bg-surface/60 px-3 py-2 hover:bg-muted/80" href={selectedProduct.sourcePage} target="_blank" rel="noreferrer">
                         Open source page
                       </a>
                       {documentLinks.slice(0, 3).map((entry) => (
-                        <a key={entry.url} className="block rounded-lg border border-border/80 bg-slate-950/30 px-3 py-2 hover:bg-white/5" href={entry.url} target="_blank" rel="noreferrer">
+                        <a key={entry.url} className="block rounded-lg border border-border/80 bg-surface/60 px-3 py-2 hover:bg-muted/80" href={entry.url} target="_blank" rel="noreferrer">
                           {titleCase(entry.label)}
                         </a>
                       ))}
@@ -333,8 +337,8 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
 
           </div>
 
-          <div className="space-y-6">
-            <Card className="xl:mt-auto">
+          <div className="flex flex-col gap-6 xl:h-full">
+            <Card>
               <CardHeader>
                 <CardTitle>Approval Configuration</CardTitle>
                 <CardDescription>
@@ -344,13 +348,13 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
               <CardContent className="space-y-5">
                 <div className="grid gap-5 md:grid-cols-2">
                   <label className="space-y-2 text-sm">
-                    <span className="font-medium text-slate-200">Quantity</span>
+                    <span className="font-medium text-foreground">Quantity</span>
                     <input
                       type="number"
                       min={1}
                       value={selection.quantity}
                       onChange={(event) => updateSelection("quantity", Math.max(1, Number(event.target.value || 1)))}
-                      className="h-11 w-full rounded-xl border border-border bg-slate-950/60 px-3 text-white outline-none transition focus:border-primary"
+                      className="h-11 w-full rounded-xl border border-border bg-input px-3 text-foreground outline-none transition focus:border-primary"
                     />
                   </label>
 
@@ -361,7 +365,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
 
                     return (
                       <label key={key} className="space-y-2 text-sm">
-                        <span className="flex items-center gap-2 font-medium text-slate-200">
+                        <span className="flex items-center gap-2 font-medium text-foreground">
                           {selectionLabels[key]}
                           {autoSelected ? <Badge variant="muted">Auto</Badge> : null}
                         </span>
@@ -369,7 +373,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                           value={value}
                           disabled={autoSelected && options.length === 1}
                           onChange={(event) => updateSelection(key, event.target.value)}
-                          className="h-11 w-full rounded-xl border border-border bg-slate-950/60 px-3 text-white outline-none transition focus:border-primary disabled:cursor-not-allowed disabled:opacity-70"
+                          className="h-11 w-full rounded-xl border border-border bg-input px-3 text-foreground outline-none transition focus:border-primary disabled:cursor-not-allowed disabled:opacity-70"
                         >
                           {options.map((option) => (
                             <option key={option} value={option}>
@@ -383,8 +387,8 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                 </div>
 
                 {selectedProduct.sampling.notes?.length ? (
-                  <div className="rounded-xl border border-border bg-slate-950/40 p-4 text-sm text-slate-300">
-                    <div className="mb-2 font-medium text-slate-100">Sampling notes</div>
+                  <div className="rounded-xl border border-border bg-surface/75 p-4 text-sm text-muted-foreground">
+                    <div className="mb-2 font-medium text-foreground">Sampling notes</div>
                     <ul className="space-y-2 pl-4">
                       {selectedProduct.sampling.notes.map((note) => (
                         <li key={note} className="list-disc">
@@ -397,29 +401,29 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="xl:mt-auto">
               <CardHeader>
                 <CardTitle>Generate Documents</CardTitle>
                 <CardDescription>Preview in-browser first, then download the same generated output if it looks right.</CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
                 {previewState.status === "error" ? (
-                  <div className="rounded-xl border border-destructive/30 bg-destructive/10 p-3 text-sm text-red-100">
+                  <div className="rounded-xl border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">
                     {previewState.error}
                   </div>
                 ) : null}
 
                 {previewState.fallbackUsed && !isPreviewModalOpen ? (
-                  <div className="rounded-xl border border-amber-400/30 bg-amber-500/10 p-3 text-sm text-amber-100">
+                  <div className="rounded-xl border border-primary/30 bg-primary/10 p-3 text-sm text-foreground">
                     The last preview used a text-only image reference fallback because the remote image could not be embedded in the PDF.
                   </div>
                 ) : null}
 
                 <div className="grid gap-3">
-                  <div className="space-y-3 rounded-2xl border border-border bg-slate-950/35 p-3.5">
+                  <div className="space-y-3 rounded-2xl border border-border bg-surface/70 p-3.5">
                     <div>
                       <div className="text-base font-semibold">Full Spec Sheet</div>
-                      <div className="text-sm text-slate-300">Full product overview with option ranges, certifications, and reference docs.</div>
+                      <div className="text-sm text-muted-foreground">Full product overview with option ranges, certifications, and reference docs.</div>
                     </div>
                     <div className="flex flex-col gap-3 sm:flex-row">
                       <Button className="sm:flex-1" onClick={() => void generate("spec", "preview")} variant="secondary">
@@ -433,10 +437,10 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                     </div>
                   </div>
 
-                  <div className="space-y-3 rounded-2xl border border-border bg-slate-950/35 p-3.5">
+                  <div className="space-y-3 rounded-2xl border border-border bg-surface/70 p-3.5">
                     <div>
                       <div className="text-base font-semibold">Approval Drawing</div>
-                      <div className="text-sm text-slate-300">Selected configuration only, plus stable specs such as lumens, CRI, and rating.</div>
+                      <div className="text-sm text-muted-foreground">Selected configuration only, plus stable specs such as lumens, CRI, and rating.</div>
                     </div>
                     <div className="flex flex-col gap-3 sm:flex-row">
                       <Button className="sm:flex-1" onClick={() => void generate("approval", "preview")} variant="secondary">
@@ -450,7 +454,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                     </div>
 
                     {quoteStatus ? (
-                      <div className="rounded-xl border border-accent/30 bg-accent/10 p-3 text-sm text-emerald-100">
+                      <div className="rounded-xl border border-accent/30 bg-accent/10 p-3 text-sm text-foreground">
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="mt-0.5 h-5 w-5 text-accent" />
                           <div>{quoteStatus}</div>
@@ -484,7 +488,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
             {mappingView === "table" ? (
               <div className="overflow-hidden rounded-2xl border border-border">
                 <table className="w-full border-collapse text-left text-sm">
-                  <thead className="bg-slate-950/40 text-slate-300">
+                  <thead className="bg-surface-strong/90 text-muted-foreground">
                     <tr>
                       <th className="px-4 py-3 font-medium">Internal Field</th>
                       <th className="px-4 py-3 font-medium">OASIS Field</th>
@@ -494,16 +498,16 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
                   <tbody>
                     {oasisRows.map((row) => (
                       <tr key={row.externalField} className="border-t border-border bg-card/40">
-                        <td className="px-4 py-3 text-slate-300">{row.internalField}</td>
-                        <td className="px-4 py-3 text-slate-200">{row.externalField}</td>
-                        <td className="px-4 py-3 font-medium text-white">{row.value}</td>
+                        <td className="px-4 py-3 text-muted-foreground">{row.internalField}</td>
+                        <td className="px-4 py-3 text-foreground">{row.externalField}</td>
+                        <td className="px-4 py-3 font-medium text-foreground">{row.value}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
             ) : (
-              <pre className="overflow-x-auto rounded-2xl border border-border bg-slate-950/60 p-4 text-xs leading-6 text-slate-100">
+              <pre className="overflow-x-auto rounded-2xl border border-border bg-input p-4 text-xs leading-6 text-foreground">
                 {JSON.stringify(oasisJson, null, 2)}
               </pre>
             )}
@@ -513,7 +517,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
 
       {isPreviewModalOpen && previewState.url ? (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-2 backdrop-blur-sm md:p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-background/80 p-2 backdrop-blur-sm md:p-4"
           onClick={closePreviewModal}
         >
           <div
@@ -522,10 +526,10 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
           >
             <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 md:px-6 md:py-4">
               <div className="space-y-1">
-                <div className="text-lg font-semibold text-white">
+                <div className="text-lg font-semibold text-foreground">
                   {previewState.mode === "spec" ? "Full Spec Sheet Preview" : "Approval Drawing Preview"}
                 </div>
-                <div className="text-sm text-slate-300">
+                <div className="text-sm text-muted-foreground">
                   {previewState.fallbackUsed
                     ? "Preview generated with a text-only image fallback."
                     : "Preview generated in-browser from the current selection."}
@@ -547,7 +551,7 @@ export function PrototypeShell({ products, initialProductSlug }: { products: Pro
               </div>
             </div>
 
-            <div className="flex-1 bg-slate-950/40 p-2 md:p-4">
+            <div className="flex-1 bg-surface/75 p-2 md:p-4">
               <iframe title="PDF preview modal" src={previewState.url} className="h-full w-full rounded-xl border border-border bg-white" />
             </div>
           </div>

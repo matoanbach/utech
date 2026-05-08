@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { ArrowRight, FileStack, Lightbulb, Workflow } from "lucide-react"
 
+import { ThemeToggle } from "@/components/theme-toggle"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -15,14 +16,17 @@ export default async function HomePage() {
       <div className="mx-auto flex max-w-7xl flex-col gap-10">
         <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div className="space-y-6">
-            <Badge variant="secondary" className="w-fit">
-              U Technology / Prototype Overview
-            </Badge>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <Badge variant="secondary" className="w-fit">
+                U Technology / Prototype Overview
+              </Badge>
+              <ThemeToggle />
+            </div>
             <div className="space-y-4">
               <h1 className="max-w-4xl text-4xl font-semibold tracking-tight md:text-6xl">
                 A fast prototype for lighting product document automation.
               </h1>
-              <p className="max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
+              <p className="max-w-3xl text-base leading-8 text-muted-foreground md:text-lg">
                 This demo turns sampled U Technology product data into a simple workflow for selecting a product, configuring options, and generating customer-facing documents in-browser.
               </p>
             </div>
@@ -47,20 +51,20 @@ export default async function HomePage() {
               <CardDescription>Three steps take the reader from product data to generated outputs.</CardDescription>
             </CardHeader>
             <CardContent className="grid gap-4 md:grid-cols-3">
-              <div className="rounded-2xl border border-border bg-slate-950/35 p-4">
+              <div className="rounded-2xl border border-border bg-surface/70 p-4">
                 <Lightbulb className="mb-3 h-5 w-5 text-primary" />
                 <div className="font-medium">Select Product</div>
-                <div className="mt-2 text-sm leading-6 text-slate-300">Choose a sampled product family from the local JSON dataset.</div>
+                <div className="mt-2 text-sm leading-6 text-muted-foreground">Choose a sampled product family from the local JSON dataset.</div>
               </div>
-              <div className="rounded-2xl border border-border bg-slate-950/35 p-4">
+              <div className="rounded-2xl border border-border bg-surface/70 p-4">
                 <FileStack className="mb-3 h-5 w-5 text-secondary" />
                 <div className="font-medium">Configure + Generate</div>
-                <div className="mt-2 text-sm leading-6 text-slate-300">Set customer-facing options, then preview or download the generated PDFs.</div>
+                <div className="mt-2 text-sm leading-6 text-muted-foreground">Set customer-facing options, then preview or download the generated PDFs.</div>
               </div>
-              <div className="rounded-2xl border border-border bg-slate-950/35 p-4">
+              <div className="rounded-2xl border border-border bg-surface/70 p-4">
                 <Workflow className="mb-3 h-5 w-5 text-accent" />
                 <div className="font-medium">Inspect Output</div>
-                <div className="mt-2 text-sm leading-6 text-slate-300">Review approval behavior and the mapped OASIS-style output.</div>
+                <div className="mt-2 text-sm leading-6 text-muted-foreground">Review approval behavior and the mapped OASIS-style output.</div>
               </div>
             </CardContent>
           </Card>
@@ -72,7 +76,7 @@ export default async function HomePage() {
               Sample Product Set
             </Badge>
             <h2 className="text-2xl font-semibold md:text-3xl">Try a sample product</h2>
-            <p className="max-w-3xl text-sm leading-7 text-slate-300 md:text-base">
+            <p className="max-w-3xl text-sm leading-7 text-muted-foreground md:text-base">
               Start with one of the sampled product families to jump directly into the live document workflow.
             </p>
           </div>
@@ -99,6 +103,15 @@ export default async function HomePage() {
             ))}
           </div>
         </section>
+
+        <footer className="border-t border-border/70 pt-6 text-sm text-muted-foreground">
+          <p>
+            Build by Toan. Portfolio: {" "}
+            <a href="https://mbach.dev" target="_blank" rel="noreferrer" className="font-medium text-foreground transition hover:text-primary">
+              mbach.dev
+            </a>
+          </p>
+        </footer>
       </div>
     </main>
   )

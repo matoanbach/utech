@@ -9,15 +9,21 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "hsl(220 20% 8%)",
-        foreground: "hsl(220 17% 97%)",
-        card: "hsl(222 18% 12%)",
-        muted: "hsl(223 15% 18%)",
-        border: "hsl(221 13% 24%)",
-        primary: "hsl(34 86% 62%)",
-        secondary: "hsl(199 82% 61%)",
-        accent: "hsl(146 68% 52%)",
-        destructive: "hsl(0 84% 60%)"
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        card: "hsl(var(--card))",
+        muted: "hsl(var(--muted))",
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        primary: "hsl(var(--primary))",
+        "primary-foreground": "hsl(var(--primary-foreground))",
+        secondary: "hsl(var(--secondary))",
+        accent: "hsl(var(--accent))",
+        destructive: "hsl(var(--destructive))",
+        "destructive-foreground": "hsl(var(--destructive-foreground))",
+        "muted-foreground": "hsl(var(--muted-foreground))",
+        surface: "hsl(var(--surface))",
+        "surface-strong": "hsl(var(--surface-strong))"
       },
       borderRadius: {
         xl: "1rem",
